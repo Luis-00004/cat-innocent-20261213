@@ -13,11 +13,14 @@ at thumbnail size in one glance.
 
 ## Run
 
+Run it with no arguments to write `/output/entry.png`, or pass
+an explicit output path:
+
 ```sh
-python3 main.py            # writes /output/entry.png
-python3 main.py out.png     # or pass an explicit output path
+python3 main.py
+python3 main.py out.png
 ```
 
-Requires Pillow (`pip install Pillow`). The render is fully
-deterministic: a 1024×1024 PNG drawn from fixed geometry, no
-randomness, no external assets.
+Stdlib-only Python 3 — no third-party packages to install. The
+render is fully deterministic: a 1024×1024 PNG drawn from fixed
+geometry, no randomness, no external assets.
